@@ -1,0 +1,487 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1001001000000000000F001 /* CrystalOfAetheriaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001001000000000000F001 /* CrystalOfAetheriaApp.swift */; };
+		A1001002000000000000F001 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001002000000000000F001 /* RootView.swift */; };
+		A1001003000000000000F001 /* JobClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001003000000000000F001 /* JobClass.swift */; };
+		A1001004000000000000F001 /* Ability.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001004000000000000F001 /* Ability.swift */; };
+		A1001005000000000000F001 /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001005000000000000F001 /* Item.swift */; };
+		A1001006000000000000F001 /* Character.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001006000000000000F001 /* Character.swift */; };
+		A1001007000000000000F001 /* Enemy.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001007000000000000F001 /* Enemy.swift */; };
+		A1001008000000000000F001 /* Story.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001008000000000000F001 /* Story.swift */; };
+		A1001009000000000000F001 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001009000000000000F001 /* GameState.swift */; };
+		A100100A000000000000F001 /* BattleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100A000000000000F001 /* BattleEngine.swift */; };
+		A100100B000000000000F001 /* DamageFormula.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100B000000000000F001 /* DamageFormula.swift */; };
+		A100100C000000000000F001 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100C000000000000F001 /* AudioEngine.swift */; };
+		A100100D000000000000F001 /* MusicComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100D000000000000F001 /* MusicComposer.swift */; };
+		A100100E000000000000F001 /* Sequencer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100E000000000000F001 /* Sequencer.swift */; };
+		A100100F000000000000F001 /* TitleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B100100F000000000000F001 /* TitleView.swift */; };
+		A1001010000000000000F001 /* StoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001010000000000000F001 /* StoryView.swift */; };
+		A1001011000000000000F001 /* WorldMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001011000000000000F001 /* WorldMapView.swift */; };
+		A1001012000000000000F001 /* BattleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001012000000000000F001 /* BattleView.swift */; };
+		A1001013000000000000F001 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001013000000000000F001 /* MenuView.swift */; };
+		A1001014000000000000F001 /* EndScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001014000000000000F001 /* EndScreens.swift */; };
+		A1001015000000000000F001 /* CharacterSprite.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001015000000000000F001 /* CharacterSprite.swift */; };
+		A1001016000000000000F001 /* EnemySprite.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001016000000000000F001 /* EnemySprite.swift */; };
+		A1001017000000000000F001 /* BackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001017000000000000F001 /* BackgroundView.swift */; };
+		A1001018000000000000F001 /* BattleEffects.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1001018000000000000F001 /* BattleEffects.swift */; };
+		A1001019000000000000F001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1001019000000000000F001 /* Assets.xcassets */; };
+		A100101A000000000000F001 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B100101A000000000000F001 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B1001001000000000000F001 /* CrystalOfAetheriaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrystalOfAetheriaApp.swift; sourceTree = "<group>"; };
+		B1001002000000000000F001 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		B1001003000000000000F001 /* JobClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobClass.swift; sourceTree = "<group>"; };
+		B1001004000000000000F001 /* Ability.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ability.swift; sourceTree = "<group>"; };
+		B1001005000000000000F001 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		B1001006000000000000F001 /* Character.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Character.swift; sourceTree = "<group>"; };
+		B1001007000000000000F001 /* Enemy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Enemy.swift; sourceTree = "<group>"; };
+		B1001008000000000000F001 /* Story.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Story.swift; sourceTree = "<group>"; };
+		B1001009000000000000F001 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		B100100A000000000000F001 /* BattleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleEngine.swift; sourceTree = "<group>"; };
+		B100100B000000000000F001 /* DamageFormula.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DamageFormula.swift; sourceTree = "<group>"; };
+		B100100C000000000000F001 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		B100100D000000000000F001 /* MusicComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicComposer.swift; sourceTree = "<group>"; };
+		B100100E000000000000F001 /* Sequencer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sequencer.swift; sourceTree = "<group>"; };
+		B100100F000000000000F001 /* TitleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TitleView.swift; sourceTree = "<group>"; };
+		B1001010000000000000F001 /* StoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoryView.swift; sourceTree = "<group>"; };
+		B1001011000000000000F001 /* WorldMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldMapView.swift; sourceTree = "<group>"; };
+		B1001012000000000000F001 /* BattleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleView.swift; sourceTree = "<group>"; };
+		B1001013000000000000F001 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
+		B1001014000000000000F001 /* EndScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndScreens.swift; sourceTree = "<group>"; };
+		B1001015000000000000F001 /* CharacterSprite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterSprite.swift; sourceTree = "<group>"; };
+		B1001016000000000000F001 /* EnemySprite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EnemySprite.swift; sourceTree = "<group>"; };
+		B1001017000000000000F001 /* BackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundView.swift; sourceTree = "<group>"; };
+		B1001018000000000000F001 /* BattleEffects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleEffects.swift; sourceTree = "<group>"; };
+		B1001019000000000000F001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B100101A000000000000F001 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C1001001000000000000F001 /* CrystalOfAetheria.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CrystalOfAetheria.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D1001001000000000000F001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E1001000000000000000F001 = {
+			isa = PBXGroup;
+			children = (
+				E1001002000000000000F001 /* CrystalOfAetheria */,
+				E1001003000000000000F001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E1001002000000000000F001 /* CrystalOfAetheria */ = {
+			isa = PBXGroup;
+			children = (
+				B1001001000000000000F001 /* CrystalOfAetheriaApp.swift */,
+				B1001002000000000000F001 /* RootView.swift */,
+				E1001004000000000000F001 /* Models */,
+				E1001005000000000000F001 /* Engine */,
+				E1001006000000000000F001 /* Audio */,
+				E1001007000000000000F001 /* Views */,
+				B1001019000000000000F001 /* Assets.xcassets */,
+				E1001008000000000000F001 /* Preview Content */,
+			);
+			path = CrystalOfAetheria;
+			sourceTree = "<group>";
+		};
+		E1001003000000000000F001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C1001001000000000000F001 /* CrystalOfAetheria.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1001004000000000000F001 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B1001003000000000000F001 /* JobClass.swift */,
+				B1001004000000000000F001 /* Ability.swift */,
+				B1001005000000000000F001 /* Item.swift */,
+				B1001006000000000000F001 /* Character.swift */,
+				B1001007000000000000F001 /* Enemy.swift */,
+				B1001008000000000000F001 /* Story.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E1001005000000000000F001 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				B1001009000000000000F001 /* GameState.swift */,
+				B100100A000000000000F001 /* BattleEngine.swift */,
+				B100100B000000000000F001 /* DamageFormula.swift */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		E1001006000000000000F001 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				B100100C000000000000F001 /* AudioEngine.swift */,
+				B100100D000000000000F001 /* MusicComposer.swift */,
+				B100100E000000000000F001 /* Sequencer.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		E1001007000000000000F001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B100100F000000000000F001 /* TitleView.swift */,
+				B1001010000000000000F001 /* StoryView.swift */,
+				B1001011000000000000F001 /* WorldMapView.swift */,
+				B1001012000000000000F001 /* BattleView.swift */,
+				B1001013000000000000F001 /* MenuView.swift */,
+				B1001014000000000000F001 /* EndScreens.swift */,
+				E1001009000000000000F001 /* Sprites */,
+				E100100A000000000000F001 /* Effects */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E1001008000000000000F001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B100101A000000000000F001 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		E1001009000000000000F001 /* Sprites */ = {
+			isa = PBXGroup;
+			children = (
+				B1001015000000000000F001 /* CharacterSprite.swift */,
+				B1001016000000000000F001 /* EnemySprite.swift */,
+				B1001017000000000000F001 /* BackgroundView.swift */,
+			);
+			path = Sprites;
+			sourceTree = "<group>";
+		};
+		E100100A000000000000F001 /* Effects */ = {
+			isa = PBXGroup;
+			children = (
+				B1001018000000000000F001 /* BattleEffects.swift */,
+			);
+			path = Effects;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F1001001000000000000F001 /* CrystalOfAetheria */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2001001000000000000F001 /* Build configuration list for PBXNativeTarget "CrystalOfAetheria" */;
+			buildPhases = (
+				F3001001000000000000F001 /* Sources */,
+				D1001001000000000000F001 /* Frameworks */,
+				F4001001000000000000F001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CrystalOfAetheria;
+			productName = CrystalOfAetheria;
+			productReference = C1001001000000000000F001 /* CrystalOfAetheria.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F0001001000000000000F001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					F1001001000000000000F001 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = F0002001000000000000F001 /* Build configuration list for PBXProject "CrystalOfAetheria" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E1001000000000000000F001;
+			productRefGroup = E1001003000000000000F001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F1001001000000000000F001 /* CrystalOfAetheria */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F4001001000000000000F001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A100101A000000000000F001 /* Preview Assets.xcassets in Resources */,
+				A1001019000000000000F001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F3001001000000000000F001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1001001000000000000F001 /* CrystalOfAetheriaApp.swift in Sources */,
+				A1001002000000000000F001 /* RootView.swift in Sources */,
+				A1001003000000000000F001 /* JobClass.swift in Sources */,
+				A1001004000000000000F001 /* Ability.swift in Sources */,
+				A1001005000000000000F001 /* Item.swift in Sources */,
+				A1001006000000000000F001 /* Character.swift in Sources */,
+				A1001007000000000000F001 /* Enemy.swift in Sources */,
+				A1001008000000000000F001 /* Story.swift in Sources */,
+				A1001009000000000000F001 /* GameState.swift in Sources */,
+				A100100A000000000000F001 /* BattleEngine.swift in Sources */,
+				A100100B000000000000F001 /* DamageFormula.swift in Sources */,
+				A100100C000000000000F001 /* AudioEngine.swift in Sources */,
+				A100100D000000000000F001 /* MusicComposer.swift in Sources */,
+				A100100E000000000000F001 /* Sequencer.swift in Sources */,
+				A100100F000000000000F001 /* TitleView.swift in Sources */,
+				A1001010000000000000F001 /* StoryView.swift in Sources */,
+				A1001011000000000000F001 /* WorldMapView.swift in Sources */,
+				A1001012000000000000F001 /* BattleView.swift in Sources */,
+				A1001013000000000000F001 /* MenuView.swift in Sources */,
+				A1001014000000000000F001 /* EndScreens.swift in Sources */,
+				A1001015000000000000F001 /* CharacterSprite.swift in Sources */,
+				A1001016000000000000F001 /* EnemySprite.swift in Sources */,
+				A1001017000000000000F001 /* BackgroundView.swift in Sources */,
+				A1001018000000000000F001 /* BattleEffects.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F0003001000000000000F001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F0003002000000000000F001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F0004001000000000000F001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CrystalOfAetheria/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crystal of Aetheria";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aetheria.CrystalOfAetheria;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F0004002000000000000F001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CrystalOfAetheria/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crystal of Aetheria";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aetheria.CrystalOfAetheria;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F0002001000000000000F001 /* Build configuration list for PBXProject "CrystalOfAetheria" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0003001000000000000F001 /* Debug */,
+				F0003002000000000000F001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2001001000000000000F001 /* Build configuration list for PBXNativeTarget "CrystalOfAetheria" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0004001000000000000F001 /* Debug */,
+				F0004002000000000000F001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F0001001000000000000F001 /* Project object */;
+}
